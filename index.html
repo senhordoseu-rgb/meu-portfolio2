@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Portfólio de Júlio César Siqueira, desenvolvedor web e automação. Criação de sites, landing pages e scripts em Python.">
+    <title>Júlio César Siqueira | Desenvolvedor Web</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, 'Segoe UI', 'Roboto', sans-serif;
+            background: #f8fafc;
+            color: #0f172a;
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .name {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1e293b, #3b82f6);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .tagline {
+            font-size: 1.25rem;
+            color: #334155;
+            border-bottom: 2px solid #e2e8f0;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+
+        /* Seções */
+        .section {
+            background: white;
+            border-radius: 1.5rem;
+            padding: 1.75rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1.25rem;
+            color: #0f172a;
+            border-left: 5px solid #3b82f6;
+            padding-left: 1rem;
+        }
+
+        /* Habilidades */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .skill-tag {
+            background: #eef2ff;
+            color: #1e40af;
+            padding: 0.4rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        /* Projetos */
+        .project {
+            border-bottom: 1px solid #e2e8f0;
+            padding: 1rem 0;
+        }
+        .project:last-child {
+            border-bottom: none;
+        }
+        .project-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #0f172a;
+            margin-bottom: 0.5rem;
+        }
+        .project-tech {
+            font-size: 0.8rem;
+            color: #3b82f6;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+        .project-desc {
+            color: #334155;
+            margin-bottom: 0.75rem;
+        }
+        .project-link {
+            display: inline-block;
+            background: #1e293b;
+            color: white;
+            text-decoration: none;
+            padding: 0.4rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+        .project-link:hover {
+            background: #0f172a;
+        }
+
+        /* Contato */
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+        .contact-btn {
+            background: #f1f5f9;
+            color: #1e293b;
+            padding: 0.6rem 1.5rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .contact-btn:hover {
+            background: #e2e8f0;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            color: #64748b;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 640px) {
+            body { padding: 1rem; }
+            .name { font-size: 2rem; }
+            .section { padding: 1.25rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Cabeçalho -->
+        <div class="header">
+            <div class="name">👨‍💻 Júlio César Siqueira</div>
+            <div class="tagline">Desenvolvedor Web & Automação | Entregas Rápidas</div>
+        </div>
+
+        <!-- Sobre -->
+        <div class="section">
+            <div class="section-title">✨ Sobre mim</div>
+            <p>Olá! Tenho 22 anos e sou desenvolvedor focado em criar soluções práticas para web e automação de tarefas. Transformo ideias em código funcional para pequenos negócios e empreendedores que precisam de resultados rápidos. Meu compromisso é com qualidade, prazos e comunicação direta com o cliente.</p>
+        </div>
+
+        <!-- Habilidades -->
+        <div class="section">
+            <div class="section-title">🛠️ Habilidades Técnicas</div>
+            <div class="skills-list">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript (ES6+)</span>
+                <span class="skill-tag">Python (Automação)</span>
+                <span class="skill-tag">Git & GitHub</span>
+                <span class="skill-tag">Design Responsivo</span>
+                <span class="skill-tag">Noções de SEO</span>
+                <span class="skill-tag">Landing Pages</span>
+            </div>
+        </div>
+
+        <!-- Projetos em Destaque -->
+        <div class="section">
+            <div class="section-title">📁 Projetos em Destaque</div>
+            
+            <div class="project">
+                <div class="project-title">🐾 Landing Page - Pet Shop "Amigo Bicho"</div>
+                <div class="project-tech">HTML5, CSS3, JavaScript</div>
+                <div class="project-desc">Página institucional completa com formulário de agendamento, mapa de localização e otimização mobile. Desenvolvida para aumentar contatos e agendamentos do negócio.</div>
+                <a href="#" class="project-link">🔗 Ver projeto →</a>
+            </div>
+
+            <div class="project">
+                <div class="project-title">📊 Automação de Planilhas de Vendas</div>
+                <div class="project-tech">Python (Pandas, OpenPyXL)</div>
+                <div class="project-desc">Script que consolida múltiplas planilhas Excel, gera relatórios com totais por vendedor e economiza horas de trabalho manual.</div>
+                <a href="#" class="project-link">🔗 Ver código →</a>
+            </div>
+
+            <div class="project">
+                <div class="project-title">🏋️ Site Institucional - Academia Corpo Ativo</div>
+                <div class="project-tech">HTML5, CSS3, PHP (Formulário)</div>
+                <div class="project-desc">Site responsivo com 3 páginas (Home, Planos, Contato), mapa interativo e formulário que envia dados por e-mail.</div>
+                <a href="#" class="project-link">🔗 Ver projeto →</a>
+            </div>
+        </div>
+
+        <!-- Contato -->
+        <div class="section">
+            <div class="section-title">📬 Vamos trabalhar juntos?</div>
+            <p style="text-align: center; margin-bottom: 0.5rem;">Estou disponível para novos desafios e projetos. Entre em contato!</p>
+            <div class="contact-links">
+                <a href="https://github.com/senhordoseu-rgb" class="contact-btn" target="_blank">🐙 GitHub</a>
+                <a href="#" class="contact-btn" target="_blank">💼 99Freelas</a>
+                <a href="mailto:julio.siqueira@exemplo.com" class="contact-btn">✉️ E-mail</a>
+            </div>
+            <p style="text-align: center; font-size: 0.8rem; margin-top: 1rem;">⬅️ Clique nos botões para me contatar</p>
+        </div>
+
+        <footer>
+            © 2025 Júlio César Siqueira | Desenvolvedor Web e Automação
+        </footer>
+    </div>
+</body>
+</html>
